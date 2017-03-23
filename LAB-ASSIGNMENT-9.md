@@ -3,10 +3,10 @@
 ![Wireframe](https://github.com/Girish85/ASE-Assignment/blob/master/Lab9/Documentation/Wireframes/Node.png)
 
 
-![Wireframe](https://github.com/Girish85/ASE-Assignment/blob/master/Lab9/Documentation/Wireframes/Node(1).png)
+![Wireframe](https://github.com/Girish85/ASE-Assignment/blob/master/Lab9/Documentation/Wireframes/Node%20(1).png)
 
 
-![Wireframe](https://github.com/Girish85/ASE-Assignment/blob/master/Lab9/Documentation/Wireframes/Node(2).png)
+![Wireframe](https://github.com/Girish85/ASE-Assignment/blob/master/Lab9/Documentation/Wireframes/Node%20(2).png)
 
 
 # **Screenshots for the application are **
